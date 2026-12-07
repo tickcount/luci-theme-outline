@@ -196,7 +196,7 @@ importers:
     devDependencies:
       '@eamonxg/luci-theme-devkit':
         specifier: ^0.3.1
-        version: 0.3.1(patch_hash=efb85b1af06555df712b0c716ae029b606286b90cdc4347b8656404810494270)(terser@5.47.1)(vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.47.1)(yaml@2.9.0))
+        version: 0.3.1(patch_hash=efb85b1af06555df712b0c716ae029b606286b90cdc4347b8656404810494270)(terser@5.51.3)(vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.51.3)(yaml@2.9.0))
       '@eamonxg/luci-theme-tokens':
         specifier: ^2.0.0
         version: 2.0.0
@@ -208,7 +208,7 @@ importers:
         version: 5.3.0
       '@tailwindcss/vite':
         specifier: ^4.3.0
-        version: 4.3.0(vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.47.1)(yaml@2.9.0))
+        version: 4.3.0(vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.51.3)(yaml@2.9.0))
       '@types/node':
         specifier: ^25.9.1
         version: 25.9.1
@@ -237,11 +237,11 @@ importers:
         specifier: ^4.3.0
         version: 4.3.0
       terser:
-        specifier: ^5.47.1
-        version: 5.47.1
+        specifier: ^5.51.3
+        version: 5.51.3
       vite:
         specifier: ^8.1.6
-        version: 8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.47.1)(yaml@2.9.0)
+        version: 8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.51.3)(yaml@2.9.0)
 
 packages:
 
@@ -830,8 +830,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  terser@5.47.1:
-    resolution: {integrity: sha512-tPbLXTI6ohPASb/1YViL428oEHu6/qv1OxqYnfaonVCFHqx4+wCd95pHrQWsL5X4pl90CTyW9piSAsS2L0VoMw==}
+  terser@5.51.3:
+    resolution: {integrity: sha512-j5jPZZ6Sz0Eg2unusKhdRzUhUlHXJ3Bw2AkIXyJ6AqajWwihUlZOdJS+KSnZzmtVk6mFGdm3hHg0+M2sgyEz5Q==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -903,10 +903,10 @@ packages:
 
 snapshots:
 
-  '@eamonxg/luci-theme-devkit@0.3.1(patch_hash=efb85b1af06555df712b0c716ae029b606286b90cdc4347b8656404810494270)(terser@5.47.1)(vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.47.1)(yaml@2.9.0))':
+  '@eamonxg/luci-theme-devkit@0.3.1(patch_hash=efb85b1af06555df712b0c716ae029b606286b90cdc4347b8656404810494270)(terser@5.51.3)(vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.51.3)(yaml@2.9.0))':
     dependencies:
-      terser: 5.47.1
-      vite: 8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.47.1)(yaml@2.9.0)
+      terser: 5.51.3
+      vite: 8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.51.3)(yaml@2.9.0)
 
   '@eamonxg/luci-theme-tokens@2.0.0':
     dependencies:
@@ -1077,12 +1077,12 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.0
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.0
 
-  '@tailwindcss/vite@4.3.0(vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.47.1)(yaml@2.9.0))':
+  '@tailwindcss/vite@4.3.0(vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.51.3)(yaml@2.9.0))':
     dependencies:
       '@tailwindcss/node': 4.3.0
       '@tailwindcss/oxide': 4.3.0
       tailwindcss: 4.3.0
-      vite: 8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.47.1)(yaml@2.9.0)
+      vite: 8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.51.3)(yaml@2.9.0)
 
   '@tybys/wasm-util@0.10.4':
     dependencies:
@@ -1331,7 +1331,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  terser@5.47.1:
+  terser@5.51.3:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.16.0
@@ -1350,7 +1350,7 @@ snapshots:
 
   undici-types@7.24.6: {}
 
-  vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.47.1)(yaml@2.9.0):
+  vite@8.1.6(@types/node@25.9.1)(jiti@2.7.0)(terser@5.51.3)(yaml@2.9.0):
     dependencies:
       lightningcss: 1.32.0
       picomatch: 4.0.7
@@ -1361,7 +1361,7 @@ snapshots:
       '@types/node': 25.9.1
       fsevents: 2.3.3
       jiti: 2.7.0
-      terser: 5.47.1
+      terser: 5.51.3
       yaml: 2.9.0
 
   wrap-ansi@9.0.2:
